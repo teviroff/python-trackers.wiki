@@ -17,4 +17,4 @@ Also, if you want to use enumerate, you can provide optional `enum` argument.
 for i, val in ForTracker('name', iterable, True): ...
 ```
 ## Implementation
-Current implementation of ForTracker may be accessed with this [link](https://github.com/teviroff/python-trackers/blob/master/src/trackers/trackers.py#L53) 
+Current implementation of **ForTracker** may be accessed with this [link](https://github.com/teviroff/python-trackers/blob/master/src/trackers/trackers.py#L53) 
